@@ -1,0 +1,6 @@
+- 👋 Hi, I’m @SammoWammo1
+- 👀 I’m interested in Game Development
+- 🌱 I’m currently learning Godot
+- 📫 How to reach me: You don't. lol
+- 😄 Pronouns: he/him
+- ⚡ Fun fact: Uhhhh...
